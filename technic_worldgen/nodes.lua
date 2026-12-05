@@ -128,7 +128,7 @@ core.register_node(":technic:uranium_block", {
 	groups = {uranium_block=1, cracky=1, level=has_mcl and 0 or 2, radioactive=2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:chromium_block", {
@@ -138,7 +138,7 @@ core.register_node(":technic:chromium_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:zinc_block", {
@@ -148,7 +148,7 @@ core.register_node(":technic:zinc_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:lead_block", {
@@ -158,7 +158,7 @@ core.register_node(":technic:lead_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:cast_iron_block", {
@@ -168,7 +168,7 @@ core.register_node(":technic:cast_iron_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:carbon_steel_block", {
@@ -178,7 +178,7 @@ core.register_node(":technic:carbon_steel_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:stainless_steel_block", {
@@ -188,7 +188,7 @@ core.register_node(":technic:stainless_steel_block", {
 	groups = {cracky=1, level=has_mcl and 0 or 2, pickaxey=4},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_metal_defaults(),
 })
 
 core.register_node(":technic:sulfur_block", {
@@ -198,7 +198,7 @@ core.register_node(":technic:sulfur_block", {
 	groups = {cracky = 3, pickaxey=1, handy=1},
 	_mcl_hardness = 1,
 	_mcl_blast_resistance = 1,
-	sounds = technic.sounds.node_sound_stone_defaults()
+	sounds = technic.sounds.node_sound_stone_defaults(),
 })
 
 core.register_node(":technic:blast_resistant_concrete", {
