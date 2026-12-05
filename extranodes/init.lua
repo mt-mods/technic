@@ -14,57 +14,80 @@ if core.get_modpath("moreblocks") then
 	-- chrome seems to be too hard of a metal to be actually sawable
 
 	stairsplus:register_all("technic", "marble", "technic:marble", {
-		description=S("Marble"),
-		groups={cracky=3, not_in_creative_inventory=1},
-		tiles={"technic_marble.png"},
+		description = S("Marble"),
+		groups = {cracky = 3, not_in_creative_inventory = 1},
+		tiles = {"technic_marble.png"},
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	stairsplus:register_all("technic", "marble_bricks", "technic:marble_bricks", {
-		description=S("Marble Bricks"),
-		groups={cracky=3, not_in_creative_inventory=1},
-		tiles={"technic_marble_bricks.png"},
+		description = S("Marble Bricks"),
+		groups = {cracky = 3, not_in_creative_inventory = 1},
+		tiles = {"technic_marble_bricks.png"},
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	stairsplus:register_all("technic", "granite", "technic:granite", {
-		description=S("Granite"),
-		groups={cracky=1, not_in_creative_inventory=1},
-		tiles={"technic_granite.png"},
+		description = S("Granite"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_granite.png"},
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	stairsplus:register_all("technic", "granite_bricks", "technic:granite_bricks", {
 		description=S("Granite Bricks"),
 		groups={cracky=1, not_in_creative_inventory=1},
 		tiles={"technic_granite_bricks.png"},
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	stairsplus:register_all("technic", "concrete", "basic_materials:concrete_block", {
-		description=S("Concrete"),
-		groups={cracky=3, not_in_creative_inventory=1},
-		tiles={"basic_materials_concrete_block.png"},
+		description = S("Concrete"),
+		groups = {cracky = 3, not_in_creative_inventory = 1},
+		tiles = {"basic_materials_concrete_block.png"},
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	stairsplus:register_all("technic", "zinc_block", "technic:zinc_block", {
-		description=S("Zinc Block"),
-		groups={cracky=1, not_in_creative_inventory=1},
-		tiles={"technic_zinc_block.png"},
+		description = S("Zinc Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_zinc_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
 	})
 
 	stairsplus:register_all("technic", "cast_iron_block", "technic:cast_iron_block", {
-		description=S("Cast Iron Block"),
-		groups={cracky=1, not_in_creative_inventory=1},
-		tiles={"technic_cast_iron_block.png"},
+		description = S("Cast Iron Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_cast_iron_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
 	})
 
 	stairsplus:register_all("technic", "carbon_steel_block", "technic:carbon_steel_block", {
-		description=S("Carbon Steel Block"),
-		groups={cracky=1, not_in_creative_inventory=1},
-		tiles={"technic_carbon_steel_block.png"},
+		description = S("Carbon Steel Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_carbon_steel_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
 	})
 
 	stairsplus:register_all("technic", "stainless_steel_block", "technic:stainless_steel_block", {
-		description=S("Stainless Steel Block"),
-		groups={cracky=1, not_in_creative_inventory=1},
-		tiles={"technic_stainless_steel_block.png"},
+		description = S("Stainless Steel Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_stainless_steel_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
+	})
+
+	stairsplus:register_all("technic", "chromium_block", "technic:chromium_block", {
+		description = S("Chromium Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_chromium_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
+	})
+
+	stairsplus:register_all("technic", "lead_block", "technic:lead_block", {
+		description = S("Lead Block"),
+		groups = {cracky = 1, not_in_creative_inventory = 1},
+		tiles = {"technic_lead_block.png"},
+		sounds = technic.sounds.node_sound_metal_defaults(),
 	})
 
 	stairsplus:register_all("technic", "blast_resistant_concrete", "technic:blast_resistant_concrete", {
@@ -76,7 +99,8 @@ if core.get_modpath("moreblocks") then
 				core.remove_node(pos)
 				core.add_item(pos, "technic:blast_resistant_concrete")
 			end
-		end
+		end,
+		sounds = technic.sounds.node_sound_stone_defaults(),
 	})
 
 	-- FIXME: Clean this function up somehow
